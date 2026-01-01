@@ -1,0 +1,19 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.c1{
+    background-color: lightblue;
+    height: 100vh;
+}
+.c3{
+    height: 90vh;
+    background-color: lightblue;
+}
+.c4 div{
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.208);
+    padding: 10px;
+    
+
+}
